@@ -2,6 +2,10 @@
 
 # Laravel Go CCPA Retention
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa-retention?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-retention/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa-retention/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-retention/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-ccpa-retention?style=flat-square)](LICENSE.md)
+
 CCPA retention (Cal. Civ. Code §1798.100(a)(3): no longer than reasonably necessary) for [Laravel for Go](https://go.laravel.com): once a column's retention period ends, anonymize it with its own strategy (`Keep` columns are nullified: the legal duty to keep them ended too). Runs daily; tombstones make it idempotent and let `ccpa:retention-reapply` erase data a backup restore brought back. The work is the [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy) engine's, over the retention periods declared with [laravel-go-ccpa](https://github.com/jeffersongoncalves/laravel-go-ccpa).
 
 Go port of [jeffersongoncalves/laravel-ccpa-retention](https://github.com/jeffersongoncalves/laravel-ccpa-retention).
